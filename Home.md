@@ -30,8 +30,8 @@ Welcome to the franklin wiki!
 ```
 {
   "id": number,
-  "deckId": number,
-  "startDate": date,
+  "deckId": string,
+  "startDate": string, //unix time stamp
   "virtueData": VirtueData[]
 }
 ```
