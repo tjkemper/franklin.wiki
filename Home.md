@@ -1,6 +1,6 @@
 Welcome to the franklin wiki!
 
-Api:
+# Api:
 
 GET /decks/{id}?page={pageNum}&size={pageSize}  returns CardData
 
@@ -8,7 +8,7 @@ POST /decks returns Deck
 
 PUT /decks/{deckId}/{cardId} expects Card returns Card
 
-Json Objects:
+# Json Objects:
 
 Deck
 {
