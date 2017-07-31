@@ -2,42 +2,50 @@ Welcome to the franklin wiki!
 
 # Api:
 
-GET /decks/{deckId}?page={pageNum}&size={pageSize}  returns CardData
+`GET` `/decks/{deckId}?page={pageNum}&size={pageSize}` returns CardData
 
-POST /decks returns Deck
+`POST` `/decks` returns Deck
 
-PUT /decks/{deckId}/{cardId} expects Card returns Card
+`PUT` `/decks/{deckId}/{cardId}` expects Card returns Card
 
 # Json Objects:
 
-Deck
+## Deck
+```
 {
-"id": number
+  "id": number
 }
+```
 
-CardData
+## CardData
+```
 {
-"data": Card[],
-"next": string,
-"previous: string
+  "data": Card[],
+  "next": string,
+  "previous: string
 }
+```
 
-Card
+## Card
+```
 {
-"id": number,
-"deckId": number,
-"startDate": date,
-"virtueData": VirtueData[]
+  "id": number,
+  "deckId": number,
+  "startDate": date,
+  "virtueData": VirtueData[]
 }
+```
 
-VirtueData
+## VirtueData
+```
 {
-"virtue": string,
-"sunday": number,
-"monday": number,
-"tuesday": number,
-"wednesday": number,
-"thursday": number,
-"friday": number,
-"saturday": number
+  "virtue": string,
+  "sunday": number,
+  "monday": number,
+  "tuesday": number,
+  "wednesday": number,
+  "thursday": number,
+  "friday": number,
+  "saturday": number
 }
+```
