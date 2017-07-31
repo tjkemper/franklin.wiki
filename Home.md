@@ -13,7 +13,8 @@ Welcome to the franklin wiki!
 ## Deck
 ```
 {
-  "id": string
+  "id": string,
+  "created": string //unix time stamp
 }
 ```
 
