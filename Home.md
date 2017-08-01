@@ -23,7 +23,8 @@ Welcome to the franklin wiki!
 {
   "data": Card[],
   "next": string,
-  "previous: string
+  "previous: string,
+  "total": number //total number of cards in deck
 }
 ```
 
