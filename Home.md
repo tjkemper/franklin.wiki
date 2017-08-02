@@ -4,6 +4,8 @@ Welcome to the franklin wiki!
 
 `GET` `/decks/{deckId}?page={pageNum}&size={pageSize}` returns CardData
 
+`GET` `/decks` expects id returns Deck
+
 `POST` `/decks` returns Deck
 
 `PUT` `/decks/{deckId}/{cardId}` expects Card returns Card
