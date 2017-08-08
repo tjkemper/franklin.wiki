@@ -12,9 +12,9 @@ Welcome to the franklin wiki!
 
 ## Stats Api
 
-`GET` `/stats` returns TotalData
+`GET` `/stats/{deckId}` returns TotalData
 
-`GET` `/stats/{virtue}` returns WeekData
+`GET` `/stats/{deckId}/{virtue}` returns WeekData
 
 # Json Objects:
 
