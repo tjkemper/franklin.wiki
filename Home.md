@@ -10,6 +10,12 @@ Welcome to the franklin wiki!
 
 `PUT` `/decks/{deckId}/{cardId}` expects Card returns Card
 
+## Stats Api
+
+`GET` `/stats` returns TotalData
+
+`GET` `/stats/{virtue}` returns WeekData
+
 # Json Objects:
 
 ## Deck
@@ -51,5 +57,39 @@ Welcome to the franklin wiki!
   "thursday": number,
   "friday": number,
   "saturday": number
+}
+```
+
+# Stats Json Objects
+
+## TotalData
+```
+{
+  "data": Total[]
+}
+```
+
+## Total
+```
+{
+  "virtue": string,
+  "total": number
+}
+```
+
+
+## WeekData
+```
+{
+  "virtue": string,
+  "data": Week[]
+}
+```
+
+## Week
+```
+{
+  "startDate": string,
+  "count": number
 }
 ```
